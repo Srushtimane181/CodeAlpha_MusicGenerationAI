@@ -1,0 +1,24 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter files
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+
+# Temporary files
+*.log
+.DS_Store
+
+# FluidSynth native libraries
+fluidsynth/
+*.dll
+
+# Dataset - temporarily excluded
+dataset/
